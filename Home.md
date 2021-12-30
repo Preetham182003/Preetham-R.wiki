@@ -1,9 +1,9 @@
-          | Name|Addres|Roll no|
-          |------------|--------|
-          |1. Preetham R|Kumarswamy layout,Bangalore|
-          |2. Kreethi S Naik|Rosanna Heights Appartment,karwar|
-          |3. Sujal Shah|Diwanji ,Nipani|
-          |4. Sabuha|Azad Nagar ,Shiggaon|
+     |Sn no|Name|Addres|Roll no| 
+     |-----|----|------|-------|
+     |1.| Preetham R|Kumarswamy layout,Bangalore|
+     |2.| Kreethi S Naik|Rosanna Heights Appartment,karwar|
+     |3.| Sujal Shah|Diwanji ,Nipani|
+     |4.| Sabuha|Azad Nagar ,Shiggaon|
 
 
 
