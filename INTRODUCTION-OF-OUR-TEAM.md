@@ -2,7 +2,7 @@
 |Sl no|Student Name|Roll no|Address|Hobbies|
 |-----|------------|-------|-------|-------|
 |01|Preetham R|260|Bangalore|Watching Anime|
-|02|Kreethi S Naik|212|Karawr|Drawing, Baking|
+|02|Kreethi S Naik|212|Karawar|Drawing, Baking|
 |03|Shujal Shah|207|Nipani|Playing Football|
 |04|Sabuha Hulgur|201|Shiggaon|Shopping, Listening Music|
 
